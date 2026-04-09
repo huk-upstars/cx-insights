@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(curl -sL \"https://docs.google.com/spreadsheets/d/12QbWQOLsY15Uae4wq9rrk6g15cVp9j7Vkyij-qrv2UI/gviz/tq?tqx=out:csv&sheet=Sheet1\")",
+      "Bash(curl -sL \"https://docs.google.com/spreadsheets/d/12QbWQOLsY15Uae4wq9rrk6g15cVp9j7Vkyij-qrv2UI/edit\")",
+      "Bash(curl -sL \"https://docs.google.com/spreadsheets/d/12QbWQOLsY15Uae4wq9rrk6g15cVp9j7Vkyij-qrv2UI/gviz/tq?tqx=out:json\")",
+      "Bash(curl -sL \"https://docs.google.com/spreadsheets/d/12QbWQOLsY15Uae4wq9rrk6g15cVp9j7Vkyij-qrv2UI/pubhtml\")",
+      "Bash(python3 -c \" import sys, re html = sys.stdin.read\\(\\) names = re.findall\\(r'switchToSheet\\\\\\([^\\)]+\\\\\\)[^>]*>\\([^<]+\\)<', html\\) print\\('\\\\n'.join\\(names[:20]\\)\\)\")",
+      "Bash(curl -sL \"https://docs.google.com/spreadsheets/d/12QbWQOLsY15Uae4wq9rrk6g15cVp9j7Vkyij-qrv2UI/gviz/tq?tqx=out:csv&sheet=15w%3A%2006.04-12.04\")",
+      "Bash(python3 -c \" import csv, sys, collections reader = csv.DictReader\\(sys.stdin\\) rows = list\\(reader\\) print\\(f'Total rows: {len\\(rows\\)}'\\) for field in ['Product','GEO','Канал','Категорія','Sentiment','Відповідальна команда','Статус','User Platform']: vals = collections.Counter\\(r.get\\(field,''\\).strip\\(\\) for r in rows if r.get\\(field,''\\).strip\\(\\)\\) print\\(f'\\\\n{field}: {dict\\(vals.most_common\\(8\\)\\)}'\\) \")"
+    ]
+  }
+}
